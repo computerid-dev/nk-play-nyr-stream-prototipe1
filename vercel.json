@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/privacy", "destination": "/nk-play/privacy.html" },
+    { "source": "/terms", "destination": "/nk-play/terms.html" }
+  ]
+}
